@@ -1,0 +1,6 @@
+Applications:
+    moose_th_intro:
+        app_types:
+            - moose_th_introApp
+        content_directory: ${ROOT_DIR}/doc/content
+        log_default: WARNING
